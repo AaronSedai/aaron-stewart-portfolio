@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<title>About Me</title>
+</head>
+<body class="about">
+	<div id="wrap">
+		<ul id="aboutNav">
+			<li><a href="index.html">Home</a></li>
+			<li id="about"><a href="aboutMe_page.html">About Me</a></li>
+			<li><a href="music_page.html">Music</a></li>			
+			<li><a href="contact_Page.html">Contact</a></li>
+		</ul>
+	</div>
+	
+	<main class="aboutPage">
+		<section class="aboutIntro">
+			
+			<div class="aboutPhoto">
+				<img src="images/AaronButtonDown.jpg" alt="Portrait photograph">
+			</div>
+			
+			<div class="aboutText">
+				<h1>About Me</h1>
+					<p>I was born in 1977 and have lived a most adventurous life. My father
+            served in the U.S. Army, and growing up, my family traveled across
+            the United States and parts of Europe. As I got older, I continued
+            those traveling adventures until it was time for university, where
+            I studied music at Sam Houston State University and later Computer
+            Information Systems at Texas A&amp;M University–Central Texas.</p>
+					<p>Along the way, I developed a fascination with language and human
+            communication. I studied Spanish, French, and American Sign Language,
+            and more recently have begun tackling Mandarin Chinese. When I'm not
+            studying something new, you're likely to find me in my studio
+            composing, arranging, performing, or recording music.</p>
+					<p>My professional life has been just as varied. I spent more than a
+            decade managing restaurants, leading teams of hosts, servers,
+            bartenders, cooks, support staff, and managers while learning the
+            art of hospitality and people management firsthand. That experience
+            left me with a deep respect for the people who make the restaurant
+            industry work and taught me a great deal about leadership,
+            communication, adaptability, and working with people from all walks
+            of life.</p>
+			</div>
+		</section>
+		<section class="whatIDo">
+			<h2>What I Do</h2>
+				<p>Nowadays, I'm building on my bachelor's degree in Computer Information
+				   Systems through the study of computer forensics and hands-on personal
+				   projects. I enjoy taking an idea, figuring out how all the pieces fit
+				   together, and then learning whatever I need to turn it into something real.
+				</p>
+				<p>Those projects have taken me in some wonderfully different directions:
+				   creating an AI-assisted proxy Commander deck for Magic: The Gathering,
+				   developing a herb-and-spice application for the wishful and confused
+				   (but soon-to-be expert) chef, and designing and building the website
+				   you're exploring right now.
+				</p>
+				<p>Technology, music, language, creativity, and problem-solving may seem
+				   like rather different interests, but for me, they're connected by
+				   curiosity. I like learning how things work, discovering how they fit
+				   together, and figuring out what I can create with them.
+				</p>
+				<p class="aboutClosing">
+				   I keep myself always intrigued, always inspired, and always looking
+				   for the next thing to puzzle out.
+				</p>
+		</section>
+		<section class="featuredProject">
+			<h2>Featured Project</h2>
+			<p class="projectIntro">
+				An AI-assisted <em>Magic: The Gathering</em> proxy Commander deck
+				inspired by Robert Jordan's <em>The Wheel of Time</em> book series.
+			</p>
+		
+		<div class="projectGallery">
+			<a href="images/moiraine-damodred.png">
+				<img src="images/moiraine-damodred.png" alt="Moiraine Damodred custom MTG card">
+			</a>
+			<a href="images/horn-of-valere.png">
+				<img src="images/horn-of-valere.png" alt="Horn of Valere custom MTG card">
+			</a>
+			<a href="images/compulsion.png">
+				<img src="images/compulsion.png" alt="Compulsion custom MTG card">
+			</a>
+			<a href="images/bowl-of-winds.png">
+				<img src="images/bowl-of-winds.png" alt="Bowl of Winds custom MTG card">
+			</a>
+			<a href="images/cleansing-saidin.png">
+				<img src="images/cleansing-saidin.png" alt="The Cleansing of Saidin custom MTG card">
+			</a>
+			<a href="images/white-tower.png">
+				<img src="images/white-tower.png" alt="White Tower custom MTG card">
+			</a>
+		</div>
+		<p class="projectLink">
+			To view this entire project, visit my
+			<a href="https://github.com/AaronSedai/wheel-of-time-mtg-deck"
+			target="_blank"
+			rel="noopener noreferrer">GitHub repository</a>.
+		</p>
+		</section>
+	</main>
+	
+	<dialog id="cardLightbox">
+		<button id="closeLightbox" type="button" aria-label="Close card preview">
+			&times;
+		</button>
+		<img id="lightboxImage" src="" alt="Expanded card preview">
+	</dialog>
+	
+	<script src="aaronWebsiteJS.js"></script>
+</body>
+</html>

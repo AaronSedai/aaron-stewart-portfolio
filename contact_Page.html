@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	
+	<title>Contact Page</title>
+	
+</head>
+<body class="contact">
+	<div class="contactEnvelope" aria-hidden="true">
+		<img src="images/envelope.png" alt="">
+	</div>
+	<div id="wrap">
+		<ul id="contactNav"> 
+		<li><a href="index.html">Home</a></li>
+		<li><a href="aboutMe_page.html">About Me</a></li>
+		<li><a href="music_page.html">Music</a></li>	
+		<li id="contactUnderline"><a href="contact_Page.html">Contact</a></li>
+		</ul>
+	</div>
+	<div class="socialMedia">
+		<div class="socialIcons">
+		<div id="socialTwitter">
+			<a href="https://x.com/whiskeyandmagic"
+			class="fa fa-twitter"
+			aria-label="Visit my X profile"
+			target="_blank"
+			rel="noopener noreferrer"></a>
+		</div>
+		<div id="socialInsta">
+			<a href="https://www.instagram.com/sister.mary.chicken/"
+			class="fa fa-instagram"
+			aria-label="Visit my Instagram profile"
+			target="_blank"
+			rel="noopener noreferrer"></a>
+		</div>
+		<div id="socialLinkedIn">
+			<a href="https://www.linkedin.com/in/aaron-stewart-219825195/"
+			class="fa fa-linkedin"
+			aria-label="Visit my LinkedIn profile"
+			target="_blank"
+			rel="noopener noreferrer"></a>
+		</div>
+		</div>
+	</div>
+	<form
+		id="contactForm"
+		class="contactInfo"
+		action="https://formspree.io/f/xbgonbwj"
+		method="POST">
+		
+		<div id="realOrFake">
+			<h3 id="rOrF"><b>Use Your Name Or A Nickname:</b></h3>
+		</div>
+		<div id="displayName">
+			<input type="text"
+			id="displayNameInput"
+			name="name"
+			placeholder="Display Name"
+			maxlength="30"
+			required>
+		</div>
+		<div id="emailAddress">
+			<h3><b>Your Email</b></h3>
+			<input
+				type="email"
+				id="email"
+				name="email"
+				placeholder="Email Address"
+				maxlength="100"
+				required>
+		</div>
+		<div id="comment-here">
+			<h3><b>Send Me a Message</b></h3>
+		</div>
+		<div id="userComments">
+			<textarea
+				id="comments"
+				name="message"
+				rows="5"
+				cols="50"
+				placeholder="Leave your message here..."
+				required></textarea>
+		</div>
+		
+		<input
+		type="text"
+		name="_gotcha"
+		tabindex="-1"
+		autocomplete="off"
+		style="display: none;">
+		
+		<div id="submitButton">
+			<button type="submit" id="userButton">Send Message</button>
+		</div>
+	</form>
+	<dialog id="messageConfirmation">
+	
+		<button
+			id="closeConfirmation"
+			type="button"
+			aria-label="Close message confirmation">
+			&times;
+		</button>
+		
+		<div class="confirmationContent">
+			<h2>Message Sent</h2>
+			<p>Thank you! Your message has been sent successfully.</p>
+		</div>
+	</dialog>
+	<script src="aaronWebsiteJS.js"></script>
+</body>
+</html>
